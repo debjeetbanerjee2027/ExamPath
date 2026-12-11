@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "ssc-reasoning-001",
+      "question": "Which number comes next: 3, 6, 12, 24, …?",
+      "options": { "A": "30", "B": "36", "C": "48", "D": "50" },
+      "correctAnswer": "C",
+      "topic": "Number series",
+      "difficulty": "Easy",
+      "explanation": "Each number is twice the one before it."
+    },
+    {
+      "id": "ssc-reasoning-002",
+      "question": "If BOOK is coded as CPPL by moving each letter one place forward, how is PEN coded?",
+      "options": { "A": "QFO", "B": "ODM", "C": "RGP", "D": "QEN" },
+      "correctAnswer": "A",
+      "topic": "Coding and decoding",
+      "difficulty": "Easy",
+      "explanation": "Move each letter forward by one: P→Q, E→F, N→O."
+    },
+    {
+      "id": "ssc-reasoning-003",
+      "question": "Which direction is opposite to north-east?",
+      "options": { "A": "North-west", "B": "South-east", "C": "South-west", "D": "East" },
+      "correctAnswer": "C",
+      "topic": "Direction sense",
+      "difficulty": "Easy",
+      "explanation": "The opposite of north-east is south-west."
+    }
+  ],
+  "preparedTests": [
+    { "id": "ssc-reasoning-prepared-1", "title": "Reasoning practice set", "durationMinutes": 5, "questions": ["ssc-reasoning-001", "ssc-reasoning-002"] }
+  ]
+}

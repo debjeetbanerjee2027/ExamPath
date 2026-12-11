@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12233f">
+    <meta name="description" content="Prepare for CAT, IBPS, SSC, GATE, and more with focused practice tests.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>ExamPath | Practice tests for your next step</title>
+    <script src="./site-config.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#" data-page="home" aria-label="ExamPath home">
+          <span class="brand-mark" aria-hidden="true">E</span>
+          <span class="brand-copy"><strong>exam<span>path</span></strong><small>PREPARE WITH PURPOSE</small></span>
+        </a>
+        <div class="nav-label">YOUR STUDY SPACE</div>
+        <nav class="side-nav">
+          <button class="nav-item is-active" data-page="home"><span class="nav-icon" aria-hidden="true">⌂</span>Home</button>
+          <button class="nav-item" data-page="topics"><span class="nav-icon" aria-hidden="true">◉</span>Topics</button>
+          <button class="nav-item" data-page="history"><span class="nav-icon" aria-hidden="true">◷</span>Test history</button>
+          <button class="nav-item" data-page="settings"><span class="nav-icon" aria-hidden="true">⚙</span>Settings</button>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <div class="offline-card"><span class="offline-dot"></span><div><strong>Study with confidence</strong><small>Your results are saved in this browser.</small></div></div>
+        <div class="sidebar-footer">A CLEAR PATH TO YOUR NEXT MILESTONE</div>
+      </aside>
+      <div class="app-shell">
+        <header class="topbar">
+          <div class="topbar-context"><span class="eyebrow">INDIA'S EXAM PREP DESK</span><span class="topbar-title">A little progress, every day.</span></div>
+          <div class="topbar-actions"><span class="online-badge"><span class="offline-dot"></span>Ready to study</span><span class="avatar" aria-label="Guest learner">ST</span></div>
+        </header>
+        <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+        <footer class="site-footer"><span>Practice with care. Verify official exam updates with the exam authority.</span></footer>
+      </div>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

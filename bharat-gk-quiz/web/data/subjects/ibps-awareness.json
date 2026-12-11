@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "ibps-awareness-001",
+      "question": "Which institution is responsible for monetary policy in India?",
+      "options": { "A": "Reserve Bank of India", "B": "Election Commission of India", "C": "NITI Aayog", "D": "Finance Commission" },
+      "correctAnswer": "A",
+      "topic": "Indian banking",
+      "difficulty": "Easy",
+      "explanation": "The Reserve Bank of India is India's central bank and is responsible for monetary policy."
+    },
+    {
+      "id": "ibps-awareness-002",
+      "question": "What does ATM commonly stand for in banking?",
+      "options": { "A": "Automated Teller Machine", "B": "Account Transfer Method", "C": "Automatic Treasury Module", "D": "Anytime Transaction Memo" },
+      "correctAnswer": "A",
+      "topic": "Banking terms",
+      "difficulty": "Easy",
+      "explanation": "ATM stands for Automated Teller Machine."
+    },
+    {
+      "id": "ibps-awareness-003",
+      "question": "Which document is commonly used as proof of identity to open a bank account in India?",
+      "options": { "A": "Aadhaar card", "B": "Library card", "C": "Bus ticket", "D": "Shopping receipt" },
+      "correctAnswer": "A",
+      "topic": "Banking basics",
+      "difficulty": "Easy",
+      "explanation": "Aadhaar is one of the officially accepted identity documents, subject to current KYC rules."
+    }
+  ],
+  "preparedTests": [
+    { "id": "ibps-awareness-prepared-1", "title": "Banking awareness starter", "durationMinutes": 5, "questions": ["ibps-awareness-001", "ibps-awareness-002"] }
+  ]
+}

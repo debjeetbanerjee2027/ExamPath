@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "ibps-reasoning-001",
+      "question": "If P is taller than Q, and Q is taller than R, who is the shortest?",
+      "options": { "A": "P", "B": "Q", "C": "R", "D": "Cannot be determined" },
+      "correctAnswer": "C",
+      "topic": "Ordering",
+      "difficulty": "Easy",
+      "explanation": "The order is P, then Q, then R from tallest to shortest."
+    },
+    {
+      "id": "ibps-reasoning-002",
+      "question": "Choose the item that does not belong: 4, 9, 16, 20, 25.",
+      "options": { "A": "4", "B": "9", "C": "20", "D": "25" },
+      "correctAnswer": "C",
+      "topic": "Classification",
+      "difficulty": "Easy",
+      "explanation": "All the others are perfect squares."
+    },
+    {
+      "id": "ibps-reasoning-003",
+      "question": "A person walks 5 km north and then 5 km south. Where are they relative to the starting point?",
+      "options": { "A": "5 km north", "B": "5 km south", "C": "At the starting point", "D": "10 km north" },
+      "correctAnswer": "C",
+      "topic": "Direction sense",
+      "difficulty": "Easy",
+      "explanation": "The two equal movements in opposite directions cancel out."
+    }
+  ],
+  "preparedTests": [
+    { "id": "ibps-reasoning-prepared-1", "title": "Reasoning quick set", "durationMinutes": 5, "questions": ["ibps-reasoning-001", "ibps-reasoning-002"] }
+  ]
+}

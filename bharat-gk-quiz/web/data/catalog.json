@@ -1,0 +1,127 @@
+{
+  "groups": [
+    {
+      "id": "management",
+      "name": "Management",
+      "icon": "↗",
+      "exams": [
+        {
+          "id": "cat",
+          "name": "CAT",
+          "description": "Build confidence across the core areas of the Common Admission Test.",
+          "subjects": [
+            {
+              "id": "cat-dilr",
+              "name": "Reasoning and Data Interpretation — CAT",
+              "description": "Logic, arrangements, and interpreting data.",
+              "drivePath": "subjects/cat-dilr/content.json",
+              "dataUrl": "./data/subjects/cat-dilr.json"
+            },
+            {
+              "id": "cat-quant",
+              "name": "Quantitative Aptitude — CAT",
+              "description": "Practise foundational number and arithmetic questions.",
+              "drivePath": "subjects/cat-quant/content.json",
+              "dataUrl": "./data/subjects/cat-quant.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banking",
+      "name": "Banking",
+      "icon": "₹",
+      "exams": [
+        {
+          "id": "ibps-po",
+          "name": "IBPS PO",
+          "description": "Prepare for the Institute of Banking Personnel Selection Probationary Officer exam.",
+          "subjects": [
+            {
+              "id": "ibps-reasoning",
+              "name": "Reasoning — IBPS",
+              "description": "Practise logic and reasoning questions for banking exams.",
+              "drivePath": "subjects/ibps-reasoning/content.json",
+              "dataUrl": "./data/subjects/ibps-reasoning.json"
+            },
+            {
+              "id": "ibps-awareness",
+              "name": "General Awareness — IBPS",
+              "description": "Review general knowledge and banking awareness.",
+              "drivePath": "subjects/ibps-awareness/content.json",
+              "dataUrl": "./data/subjects/ibps-awareness.json"
+            }
+          ]
+        },
+        {
+          "id": "ibps-clerk",
+          "name": "IBPS Clerk",
+          "description": "Prepare for the Institute of Banking Personnel Selection Clerk exam.",
+          "subjects": [
+            {
+              "id": "ibps-clerk-reasoning",
+              "name": "Reasoning — IBPS Clerk",
+              "description": "Practise logic and reasoning questions for banking exams.",
+              "drivePath": "subjects/ibps-reasoning/content.json",
+              "dataUrl": "./data/subjects/ibps-reasoning.json"
+            },
+            {
+              "id": "ibps-clerk-awareness",
+              "name": "General Awareness — IBPS Clerk",
+              "description": "Review general knowledge and banking awareness.",
+              "drivePath": "subjects/ibps-awareness/content.json",
+              "dataUrl": "./data/subjects/ibps-awareness.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "Government jobs",
+      "icon": "◎",
+      "exams": [
+        {
+          "id": "ssc",
+          "name": "SSC (Staff Selection Commission)",
+          "description": "Practise foundational topics for Staff Selection Commission exams.",
+          "subjects": [
+            {
+              "id": "ssc-reasoning",
+              "name": "General Intelligence and Reasoning — SSC",
+              "description": "Practise patterns, logic, and verbal reasoning.",
+              "drivePath": "subjects/ssc-reasoning/content.json",
+              "dataUrl": "./data/subjects/ssc-reasoning.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "icon": "⌘",
+      "exams": [
+        {
+          "id": "gate",
+          "name": "GATE",
+          "description": "Start with general aptitude and add discipline-specific topics as you grow.",
+          "subjects": [
+            {
+              "id": "gate-aptitude",
+              "name": "Engineering Aptitude — GATE",
+              "description": "Practise basic numerical and analytical aptitude.",
+              "drivePath": "subjects/gate-aptitude/content.json",
+              "dataUrl": "./data/subjects/gate-aptitude.json"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "earning": {
+    "affiliates": [],
+    "sponsors": []
+  }
+}

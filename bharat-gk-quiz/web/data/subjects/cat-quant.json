@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "cat-quant-001",
+      "question": "What is 15% of 240?",
+      "options": { "A": "24", "B": "30", "C": "36", "D": "40" },
+      "correctAnswer": "C",
+      "topic": "Percentages",
+      "difficulty": "Easy",
+      "explanation": "10% of 240 is 24 and 5% is 12, so 15% is 36."
+    },
+    {
+      "id": "cat-quant-002",
+      "question": "A number increases from 80 to 100. What is the percentage increase?",
+      "options": { "A": "20%", "B": "25%", "C": "28%", "D": "30%" },
+      "correctAnswer": "B",
+      "topic": "Percentages",
+      "difficulty": "Easy",
+      "explanation": "The increase is 20. Dividing by the original 80 gives 25%."
+    },
+    {
+      "id": "cat-quant-003",
+      "question": "The average of five consecutive integers is 18. What is the largest integer?",
+      "options": { "A": "18", "B": "19", "C": "20", "D": "21" },
+      "correctAnswer": "C",
+      "topic": "Averages",
+      "difficulty": "Medium",
+      "explanation": "The middle integer is the average, 18; the five numbers are 16 through 20."
+    }
+  ],
+  "preparedTests": [
+    { "id": "cat-quant-prepared-1", "title": "Quant basics", "durationMinutes": 5, "questions": ["cat-quant-001", "cat-quant-003"] }
+  ]
+}

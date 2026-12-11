@@ -1,0 +1,39 @@
+{
+  "questions": [
+    {
+      "id": "cat-dilr-001",
+      "question": "A team has 3 members chosen from A, B, C, and D. If A must be included, how many different teams are possible?",
+      "options": { "A": "2", "B": "3", "C": "4", "D": "6" },
+      "correctAnswer": "B",
+      "topic": "Counting",
+      "difficulty": "Easy",
+      "explanation": "Choose 2 of the remaining 3 people: 3 possible teams."
+    },
+    {
+      "id": "cat-dilr-002",
+      "question": "Find the next number in the sequence: 2, 6, 12, 20, 30, …",
+      "options": { "A": "36", "B": "40", "C": "42", "D": "44" },
+      "correctAnswer": "C",
+      "topic": "Patterns",
+      "difficulty": "Easy",
+      "explanation": "The terms are 1×2, 2×3, 3×4, 4×5, 5×6; the next is 6×7 = 42."
+    },
+    {
+      "id": "cat-dilr-003",
+      "question": "If every analyst is a reader and no reader is a pilot, which statement must be true?",
+      "options": { "A": "Every pilot is an analyst", "B": "No analyst is a pilot", "C": "Some readers are pilots", "D": "No analyst is a reader" },
+      "correctAnswer": "B",
+      "topic": "Logical deduction",
+      "difficulty": "Medium",
+      "explanation": "Analysts are readers, and readers are not pilots; therefore analysts are not pilots."
+    }
+  ],
+  "preparedTests": [
+    {
+      "id": "cat-dilr-prepared-1",
+      "title": "Reasoning warm-up",
+      "durationMinutes": 5,
+      "questions": ["cat-dilr-001", "cat-dilr-002"]
+    }
+  ]
+}

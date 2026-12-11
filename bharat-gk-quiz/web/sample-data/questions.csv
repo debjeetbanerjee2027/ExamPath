@@ -1,0 +1,3 @@
+id,question,optionA,optionB,optionC,optionD,correctAnswer,subject,topic,difficulty,explanation,source,lastVerified,language
+polity-001,"Which part of the Constitution of India contains the Directive Principles of State Policy?",Part III,Part IV,Part V,Part IVA,B,Indian Polity,Constitution,easy,"The Directive Principles of State Policy are set out in Part IV of the Constitution.","Constitution of India, Part IV",2025-01-01,en
+geography-001,"Which is the longest river that flows entirely within India?",Godavari,Narmada,Krishna,Mahanadi,A,Geography,Rivers,medium,"The Godavari is often called the Dakshin Ganga.","Reference source to be verified before publication",2025-01-01,en

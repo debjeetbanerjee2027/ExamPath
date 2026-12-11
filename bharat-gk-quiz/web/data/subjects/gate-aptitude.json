@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "gate-aptitude-001",
+      "question": "A project has 4 tasks that take 2, 3, 4, and 5 days. If completed one after another, how many days are needed?",
+      "options": { "A": "10", "B": "12", "C": "14", "D": "15" },
+      "correctAnswer": "C",
+      "topic": "Numerical aptitude",
+      "difficulty": "Easy",
+      "explanation": "Add the task durations: 2 + 3 + 4 + 5 = 14 days."
+    },
+    {
+      "id": "gate-aptitude-002",
+      "question": "A machine produces 120 units in 4 hours. At the same rate, how many units does it produce in 7 hours?",
+      "options": { "A": "180", "B": "200", "C": "210", "D": "240" },
+      "correctAnswer": "C",
+      "topic": "Rate and proportion",
+      "difficulty": "Easy",
+      "explanation": "The rate is 30 units per hour; 30 × 7 = 210."
+    },
+    {
+      "id": "gate-aptitude-003",
+      "question": "Choose the closest meaning of “concise.”",
+      "options": { "A": "Brief", "B": "Unclear", "C": "Lengthy", "D": "Unrelated" },
+      "correctAnswer": "A",
+      "topic": "Verbal aptitude",
+      "difficulty": "Easy",
+      "explanation": "Concise means brief and expressed in few words."
+    }
+  ],
+  "preparedTests": [
+    { "id": "gate-aptitude-prepared-1", "title": "GATE aptitude starter", "durationMinutes": 5, "questions": ["gate-aptitude-001", "gate-aptitude-003"] }
+  ]
+}
